@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0%;
+  padding: 0%;
+  list-style-type: none;
+}
+:root {
+  --color-divs-background: rgba(112, 0, 110, 0.805);
+  --color-divs-border:  rgba(255, 255, 255, 0.16);
+  --color-font: whitesmoke;
+  --color-btn-confirm-background:rgb(214, 250, 164);
+  --color-btn-confirm-background-hover: rgb(172, 255, 47);
+ --color-btn-delete-background: rgb(255, 116, 116);
+ --color-btn-delete-background-hover: rgb(255, 47, 47);
+}
+html,body {
+  background-color: black;
+  background-image:linear-gradient(4deg,rgba(2, 0, 0, 1) 20%, rgb(73, 5, 84) 64%, rgb(1, 16, 53) 100%);
+  background-repeat: no-repeat;
+  height: 95%;
+}

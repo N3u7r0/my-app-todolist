@@ -1,0 +1,14 @@
+<form class="formulario">
+    <!-- se referencia el input para pasar su valor con conotacion de punto asi lo guarda en la signal task  ( no puedo usar event.target.value xq me dice q posiblemente es null))-->
+    <input #tareaRef (input)="taskInput.set(tareaRef.value);" class="input_tarea" type="text"
+        placeholder="Ingrese la tarea" [value]="taskInput()">
+
+    <div class="div_prioridad">
+        <!-- se usa priordadRef.valueAsNumber xq el input pasa los valores como un string x defecto -->
+        <input  #prioridadRef (input)="prioridadInput.set(prioridadRef.valueAsNumber)" type="range" min="0" max="2"[value]="prioridadInput()">
+        <label> {{getPrioridadLabel(prioridadInput())}}</label>
+    </div>
+    <br>
+    <!-- depende el boleano de la signal, le otorga una class -->
+    <button  type="button" [ngClass]="disableBtn() ? 'botonOff' : 'botonOn'" [disabled]="disableBtn()"(click)="addNewTask()"> Ingresar tarea</button>
+</form>

@@ -1,0 +1,17 @@
+<td class="td-tarea-edit">
+  <input #inputEditRef class="input-tarea-edit" type="text" [value]="taskToEdit!.task"
+    (input)="taskToEdit!.task = $any($event.target).value" />
+</td>
+<td class="td-prioridad-edit">
+  <select class="select-prioridad-edit" (input)="taskToEdit!.prioridad = $any($event.target).value"
+    [value]="taskToEdit!.prioridad">
+
+    <option value="Baja">Baja</option>
+    <option value="Media">Media</option>
+    <option value="Alta">Alta</option>
+  </select>
+</td>
+<td class="td-acciones">
+  <button class="btn-guardar" (click)="editarTarea(taskToEdit!)" [disabled]="!inputEditRef.value">Guardar</button>
+  <button class="btn-cancelar" (click)="cancelarEdicion()">Cancelar</button>
+</td>

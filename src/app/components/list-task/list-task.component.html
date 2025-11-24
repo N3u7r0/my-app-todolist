@@ -1,0 +1,39 @@
+<div class="div_tareas">
+  <h2>Tareas</h2>
+
+  <div class="div-tabla" *ngIf="tasks.length !== 0">
+    <table class="tabla_tareas">
+      <thead>
+        <tr>
+          <th class="tareasG">Tareas</th>
+          <th class="prioridadG">Prioridad</th>
+          <th class="accionesG">Acciones</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        @for (tarea of tasks; track tarea.id) {
+          <!-- muestra el tr si no hay paridad con id de la tarea/ tarea a editar -->
+        @if (taskToEdit?.id !== tarea.id) {
+        <tr>
+          <td class="tareasG">{{ tarea.task }}</td>
+          <td class="prioridadG td-prioridad">{{ tarea.prioridad }}</td>
+          <td class="accionesG td-acciones">
+            <button class="btn-editar" (click)="editarTarea(tarea)">Editar</button>
+            <button class="btn-eliminar" (click)="eliminarTarea(tarea)">Eliminar</button>
+          </td>
+        </tr>
+        } @else {
+          <!-- componente edit.... si al selector del como ponente lo encciero en [] puedo ponerlo en una etiqueta -->
+        <tr app-edit-task>
+        </tr>
+        }
+        }
+
+      </tbody>
+    </table>
+  </div>
+  <span class="no_tarea" *ngIf="tasks.length === 0">
+    <p> No hay tareas disponibles</p>
+  </span>
+</div>

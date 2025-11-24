@@ -1,0 +1,62 @@
+.td-tarea-edit {
+  width: 70vw;
+  height: 4.5vh;
+  .input-tarea-edit {
+    width: 100%;
+    height: 100%;
+    font-size: larger;
+    padding-left: 0.5vw;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+.td-prioridad-edit {
+  height: 5vh;
+
+  .select-prioridad-edit {
+    height: 100%;
+    font-size: larger;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.5);
+  }
+}
+
+.td-acciones {
+  button {
+    margin: 0.1rem;
+    width: 100%;
+    height: 100%;
+    font-weight: bold;
+    cursor: pointer;
+    border: outset 2px rgba(0, 0, 0, 0.4);
+    border-radius: 5px;
+  }
+  .btn-guardar {
+    background-color: var(--color-btn-confirm-background);
+    transition: all 0.2s ease-in;
+
+    &:hover {
+      background-color: var(--color-btn-confirm-background-hover);
+      border: inset 2px rgba(0, 0, 0, 0.8);
+      transition: all 0.3s ease-in-out;
+    }
+  }
+  .btn-cancelar {
+    background-color: var(--color-btn-delete-background);
+    transition: all 0.2s ease-in;
+    &:hover {
+      background-color: var(--color-btn-delete-background-hover);
+      border: inset 2px rgba(0, 0, 0, 0.8);
+      transition: all 0.3s ease-in-out;
+    }
+  }
+}
+td {
+  border-collapse: collapse;
+  padding: 0.5rem;
+  margin: 0.1rem;
+  background-color: rgba(255, 255, 255, 0.5);
+}

@@ -1,0 +1,127 @@
+.div_tareas {
+  display: flex;
+  flex-direction: column;
+  border: solid 2px var(--color-divs-border);
+  border-radius: 0.5rem;
+  text-align: center;
+  margin: 2rem 1rem auto 1rem;
+  padding: 0.5rem;
+  background-color: var(--color-divs-background);
+  box-sizing: border-box;
+  height: 60vh;
+
+  h2 {
+    color: var(--color-font);
+  }
+
+  .div-tabla {
+    margin-top: 1rem;
+    overflow-y: auto;
+    height: 100%;
+
+    border: solid 5px var(--color-divs-border);
+    // eliminar scrollbar
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    ::-webkit-scrollbar {
+      width: 0;
+      height: 0;
+    }
+
+    .tabla_tareas {
+      width: 100%;
+      border-collapse: collapse;
+
+      .tareasG {
+        width: 70vw;
+      }
+      .prioridadG {
+        width: 5vw;
+        text-align: center;
+      }
+      .accionesG {
+        width: auto;
+        text-align: center;
+      }
+
+      th,
+      td {
+        border: 1px solid rgba(204, 204, 204, 0.25);
+        padding: 0.5rem;
+        text-align: left;
+        width: auto;
+      }
+
+      thead {
+        background-color: aliceblue;
+        position: sticky;
+        table-layout: fixed;
+        top: 0;
+      }
+
+      td {
+        background-color: rgba(169, 155, 236, 0.614);
+        color: var(--color-font);
+        font-weight: 800;
+        text-shadow: -1px 1px 5px black;
+      }
+
+      .td-acciones {
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+
+        align-items: center;
+        button {
+          width: 100%;
+          font-weight: bold;
+          cursor: pointer;
+          border: outset 2px rgba(0, 0, 0, 0.4);
+          border-radius: 5px;
+        }
+        .btn-editar {
+          background-color: var(--color-btn-confirm-background);
+          transition: all 0.2s ease-in;
+
+          &:hover {
+            background-color: var(--color-btn-confirm-background-hover);
+            border: inset 2px rgba(0, 0, 0, 0.8);
+            transition: all 0.3s ease-in-out;
+          }
+        }
+        .btn-eliminar {
+          background-color: var(--color-btn-delete-background);
+          transition: all 0.2s ease-in;
+          &:hover {
+            background-color: var(--color-btn-delete-background-hover);
+            border: inset 2px rgba(0, 0, 0, 0.8);
+            transition: all 0.3s ease-in-out;
+          }
+        }
+      }
+    }
+  }
+
+  .no_tarea {
+    color: var(--color-font);
+    font-weight: bold;
+    text-shadow: -1px 1px 5px black;
+    margin-top: 2rem;
+    position: relative;
+    left: 50%;
+    top: 40%;
+    transform: translate(-50%, -50%);
+    border: solid 2px var(--color-divs-border);
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    p {
+      font-size: xx-large;
+      color: var(--color-font);
+      position: relative;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+}
